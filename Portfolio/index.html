@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushal Kumar | Data Analytics and Web Portfolio</title>
+    <meta name="description" content="Portfolio of Khushal Kumar, a Computer Science student sharing projects in data analytics, Python, and front-end development.">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#landing" class="logo" id="logo-link">
+                <span class="logo-circle">KK</span>
+            </a>
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#experience" class="nav-link" id="link-experience">Experience</a></li>
+                    <li><a href="#education" class="nav-link" id="link-education">Education</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#certifications" class="nav-link" id="link-certifications">Certifications</a></li>
+                    <li><a href="#achievements" class="nav-link" id="link-achievements">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- PAGE 1: LANDING -->
+        <section id="landing" class="section landing-section">
+            <div class="landing-background">
+            </div>
+            <div class="container landing-container">
+                <div class="landing-content">
+                    <h1 class="landing-title" id="landing-title">Khushal Kumar</h1>
+                    <div class="landing-designation-wrapper" id="landing-designation-wrapper">
+                        <span class="designation-tag">Data Analytics</span>
+                        <span class="designation-dot"></span>
+                        <span class="designation-tag">Python Developer</span>
+                        <span class="designation-dot"></span>
+                        <span class="designation-tag">Web Developer</span>
+                    </div>
+                    <p class="landing-intro" id="landing-intro">
+                        I am a Computer Science student exploring data analytics and front-end development. My coursework and projects include job-market analysis, SQL business questions, Excel and Power BI dashboards, and interactive web apps. I am currently refreshing my analytics foundations as I prepare for entry-level opportunities.
+                    </p>
+                    <div class="landing-cta" id="landing-cta">
+                        <a href="#about" class="btn btn-primary" id="btn-learn-more">Learn More About Me <i class="fa-solid fa-arrow-down"></i></a>
+                        <div class="dropdown" id="landing-cv-resume-dropdown">
+                            <button type="button" class="btn btn-secondary dropdown-toggle" id="btn-download-menu" aria-haspopup="true" aria-expanded="false">
+                                Download CV / Resume <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="dropdown-menu" aria-labelledby="btn-download-menu">
+                                <a href="downloads/Khushal_Kumar_Resume.pdf" download="Khushal_Kumar_Resume.pdf" data-download-file="Khushal_Kumar_Resume.pdf" class="dropdown-item"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
+                                <a href="downloads/Khushal_Kumar_CV.pdf" download="Khushal_Kumar_CV.pdf" data-download-file="Khushal_Kumar_CV.pdf" class="dropdown-item"><i class="fa-solid fa-file-invoice"></i> Download CV</a>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-secondary" id="btn-get-in-touch">Get In Touch <i class="fa-solid fa-paper-plane"></i></a>
+                    </div>
+                    <div class="landing-socials" id="landing-socials">
+                        <a href="https://github.com/Khushal-Kumar" target="_blank" rel="noopener" class="social-icon" id="social-github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="social-icon" id="social-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:khushalkumar4567@gmail.com" class="social-icon" id="social-email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: ABOUT ME -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-container">
+                            <img src="Profile_Photo.jpg" alt="Khushal Kumar" class="about-profile-img" id="about-profile-img">
+                            <div class="about-image-backdrop"></div>
+                        </div>
+                        <div class="about-work-navigation" id="about-work-navigation">
+                            <p class="nav-buttons-label">Explore My Work:</p>
+                            <div class="work-nav-buttons">
+                                <a href="#experience" class="work-nav-btn" id="nav-btn-experience">Work Experience <i class="fa-solid fa-chevron-right"></i></a>
+                                <a href="#education" class="work-nav-btn" id="nav-btn-education">Education <i class="fa-solid fa-chevron-right"></i></a>
+                                <a href="#projects" class="work-nav-btn" id="nav-btn-projects">Projects <i class="fa-solid fa-chevron-right"></i></a>
+                                <a href="#skills" class="work-nav-btn" id="nav-btn-skills">Skills <i class="fa-solid fa-chevron-right"></i></a>
+                                <a href="#certifications" class="work-nav-btn" id="nav-btn-certifications">Certifications <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <p class="about-text" id="about-text">
+                            I am a fourth-year B.Tech Computer Science and Engineering student at the Central University of Haryana, expecting to graduate in June 2027. Through coursework and personal projects, I have practiced Excel, SQL, Python, Power BI, and Tableau on job-market analysis, e-commerce queries, and dashboard projects. I also build browser-based projects with HTML, CSS, and JavaScript. I completed a six-week Python Developer internship at InternPe and served as a Google Gemini Student Ambassador. I am currently revising analytics fundamentals while preparing for entry-level Data Analyst opportunities, and I am also open to suitable front-end roles.
+                        </p>
+                        
+                        <div class="about-cta">
+                            <div class="dropdown" id="about-cv-resume-dropdown">
+                                <button type="button" class="btn btn-primary dropdown-toggle" id="btn-download-menu-about" aria-haspopup="true" aria-expanded="false">
+                                    Download CV / Resume <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+                                <div class="dropdown-menu" aria-labelledby="btn-download-menu-about">
+                                    <a href="downloads/Khushal_Kumar_Resume.pdf" download="Khushal_Kumar_Resume.pdf" data-download-file="Khushal_Kumar_Resume.pdf" class="dropdown-item"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
+                                    <a href="downloads/Khushal_Kumar_CV.pdf" download="Khushal_Kumar_CV.pdf" data-download-file="Khushal_Kumar_CV.pdf" class="dropdown-item"><i class="fa-solid fa-file-invoice"></i> Download CV</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <section class="about-at-a-glance" aria-labelledby="about-glance-title">
+                            <h3 id="about-glance-title">At a glance</h3>
+                            <dl>
+                                <div><dt>Education</dt><dd>B.Tech, Computer Science and Engineering · Expected June 2027</dd></div>
+                                <div><dt>Internship</dt><dd>Python Developer Intern at InternPe · 6 weeks</dd></div>
+                                <div><dt>Current focus</dt><dd>Building Data Analyst skills with Excel, SQL, Power BI, and Python</dd></div>
+                                <div><dt>Open to</dt><dd>Entry-level Data Analyst and suitable Front-End roles</dd></div>
+                            </dl>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: WORK EXPERIENCE -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-timeline">
+                    <!-- Google Card -->
+                    <div class="experience-card card-left reveal" id="exp-google">
+                        <div class="exp-card-inner">
+                            <div class="exp-left-panel">
+                                <div class="exp-icon"><i class="fa-brands fa-google"></i></div>
+                                <span class="exp-duration">Aug 2025 - Dec 2025</span>
+                            </div>
+                            <div class="exp-right-panel">
+                                <div class="exp-header">
+                                    <h3 class="exp-role">Gemini Student Ambassador</h3>
+                                    <div class="exp-meta">
+                                        <span class="exp-company">Google (Student Ambassador Program)</span>
+                                        <span class="badge badge-campus">On-Campus</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Haryana, India</span>
+                                </div>
+                                <div class="exp-body">
+                                    <h4 class="exp-subtitle">Key Responsibilities</h4>
+                                    <ul class="exp-bullets">
+                                        <li>Represented Google's AI tools and Gemini models on campus, building data and AI literacy among peers through structured workshops and community building.</li>
+                                        <li>Drove AI literacy for 100+ students by designing and delivering 3 structured workshops on Generative AI, Gemini model capabilities, and prompt engineering.</li>
+                                        <li>Built and sustained an 80-member campus tech community through consistent session documentation, structured reporting, and knowledge-sharing workflows.</li>
+                                        <li>Curated hands-on demonstration sessions on data-driven decision-making, strengthening analytical reasoning across a cross-functional student cohort.</li>
+                                    </ul>
+                                    <h4 class="exp-subtitle">Key Achievements</h4>
+                                    <ul class="exp-achievements">
+                                        <li><i class="fa-solid fa-trophy"></i><span>Drove AI literacy for <strong>100+ students</strong> by designing 3 workshops on GenAI and Gemini, turning theory into interactive learning.</span></li>
+                                        <li><i class="fa-solid fa-chart-line"></i><span>Sustained an <strong>80-member</strong> tech community with structured workflows, improving engagement metrics.</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- InternPe Card -->
+                    <div class="experience-card card-right reveal" id="exp-internpe">
+                        <div class="exp-card-inner">
+                            <div class="exp-left-panel">
+                                <div class="exp-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                                <span class="exp-duration">Jul 2025 - Aug 2025</span>
+                            </div>
+                            <div class="exp-right-panel">
+                                <div class="exp-header">
+                                    <h3 class="exp-role">Python Developer Intern</h3>
+                                    <div class="exp-meta">
+                                        <span class="exp-company">InternPe</span>
+                                        <span class="badge badge-remote">Remote · Full-Time</span>
+                                    </div>
+                                    <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Remote</span>
+                                </div>
+                                <div class="exp-body">
+                                    <h4 class="exp-subtitle">Key Responsibilities</h4>
+                                    <ul class="exp-bullets">
+                                        <li>Completed a structured 6-week internship focused on object-oriented programming (OOP) principles and Python application architectures.</li>
+                                        <li>Delivered 4 complete Python projects in 6 weeks, independently managing scope, structuring data flows, and validating all outputs.</li>
+                                        <li>Built real-time GUI applications using Tkinter, applying event-driven programming and live data displays.</li>
+                                        <li>Engineered logical engines for game projects using 2D list-based board state representation and win/tie detection algorithms.</li>
+                                    </ul>
+                                    <h4 class="exp-subtitle">Key Achievements</h4>
+                                    <ul class="exp-achievements">
+                                        <li><i class="fa-solid fa-trophy"></i><span>Successfully delivered <strong>4 end-to-end Python projects</strong> in 6 weeks, demonstrating strong self-management and rapid coding cycles.</span></li>
+                                        <li><i class="fa-solid fa-shield-halved"></i><span>Reduced logical errors to <strong>zero</strong> in decision engines by implementing comprehensive state-validation layers.</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: EDUCATION -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-grid">
+                    <!-- B.Tech Card -->
+                    <div class="education-card card-drop reveal" id="edu-btech">
+                        <svg class="card-border-svg" width="100%" height="100%">
+                            <rect class="border-rect" x="0" y="0" width="100%" height="100%" rx="16" fill="none" />
+                        </svg>
+                        <div class="edu-card-content">
+                            <div class="edu-icon-header">
+                                <div class="edu-icon-circle"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <span class="edu-mode">Full-time</span>
+                            </div>
+                            <span class="edu-duration">2023 - Present (Expected 2027)</span>
+                            <h3 class="edu-qualification">B.Tech - Computer Science & Engineering</h3>
+                            <h4 class="edu-institution">Central University of Haryana</h4>
+                            <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Haryana, India</span>
+                            <div class="edu-highlights">
+                                <h5>Key Highlights</h5>
+                                <ul>
+                                    <li><span class="bullet-highlight">Core Focus:</span> Currently in 3rd Year with specialized focus on core CS subjects and applied programming labs.</li>
+                                    <li><span class="bullet-highlight">Key Coursework:</span> Deep study of Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, and OOP.</li>
+                                    <li><span class="bullet-highlight">Applied Labs:</span> Coursework applied in projects covering data structures organization, SQL query optimization, and system design.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Class 12 Card -->
+                    <div class="education-card card-rise reveal" id="edu-twelfth">
+                        <svg class="card-border-svg" width="100%" height="100%">
+                            <rect class="border-rect" x="0" y="0" width="100%" height="100%" rx="16" fill="none" />
+                        </svg>
+                        <div class="edu-card-content">
+                            <div class="edu-icon-header">
+                                <div class="edu-icon-circle"><i class="fa-solid fa-school"></i></div>
+                                <span class="edu-mode">Full-time</span>
+                            </div>
+                            <span class="edu-duration">2022 - 2023</span>
+                            <h3 class="edu-qualification">Class 12th (ISC Board) - Science Stream</h3>
+                            <h4 class="edu-institution">Sacred Heart Convent Higher Secondary School</h4>
+                            <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Uttar Pradesh, India</span>
+                            <div class="edu-highlights">
+                                <h5>Key Highlights</h5>
+                                <ul>
+                                    <li><span class="bullet-highlight">Specialisations:</span> Core focus on Mathematics, Physics, Chemistry, and Computer Science.</li>
+                                    <li><span class="bullet-highlight">Foundational CS:</span> Developed strong computational fundamentals and initial logical programming skills.</li>
+                                    <li><span class="bullet-highlight">Logical Reasoning:</span> Trained in structured problem solving and analytical thinking through mathematics and science coursework.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: PROJECTS -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                
+                <div class="projects-filter" id="projects-filter" aria-label="Filter projects">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+                    <button class="filter-btn" data-filter="data-analytics" aria-pressed="false">Data Analytics</button>
+                    <button class="filter-btn" data-filter="excel" aria-pressed="false">Excel</button>
+                    <button class="filter-btn" data-filter="sql" aria-pressed="false">SQL</button>
+                    <button class="filter-btn" data-filter="powerbi" aria-pressed="false">Power BI</button>
+                    <button class="filter-btn" data-filter="python" aria-pressed="false">Python / AI</button>
+                    <button class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Featured data analytics project -->
+                    <div class="project-card reveal" data-category="data-analytics python" id="proj-data-jobs-python">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-python" aria-label="Open Trending data analyst skills chart"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/python-trending-skills.png" alt="Trending data analyst skills chart" loading="lazy"></a>
+                                <span class="project-duration">Python Analysis</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">U.S. Data Jobs Market Analysis</h3>
+                                    <span class="project-type-tag">Featured Data Analytics Project</span>
+                                </div>
+                                <p class="project-desc">Analyzed 2023 U.S. job postings to understand which skills employers request across data roles, how Data Analyst skill demand changes over time, and how skills relate to salary.</p>
+                                <div class="project-outcomes">
+                                    <h4>Analysis and Findings</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Parsed skill lists and posting dates to compare demand across roles and months.</li>
+                                        <li><span class="outcome-num">2</span> Examined salary distributions and median pay by skill using grouped and pivoted data.</li>
+                                        <li><span class="outcome-num">3</span> Presented trends with bar, line, box, and scatter plots for job-market comparisons.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Pandas</span>
+                                    <span class="tech-pill">Matplotlib</span>
+                                    <span class="tech-pill">Seaborn</span>
+                                    <span class="tech-pill">Jupyter Notebook</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-python">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/python-data-jobs-notebooks.zip" download>Download notebooks</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Excel project: data jobs salary dashboard -->
+                    <div class="project-card reveal" data-category="data-analytics excel" id="proj-data-jobs-excel-dashboard">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-excel-dashboard" aria-label="Open Interactive Excel salary dashboard preview"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/excel-salary-dashboard.gif" alt="Interactive Excel salary dashboard preview" loading="lazy"></a>
+                                <span class="project-duration">Course Project</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Data Jobs Salary Dashboard</h3>
+                                    <span class="project-type-tag">Excel</span>
+                                </div>
+                                <p class="project-desc">Built an interactive dashboard from 32,672 job postings across 16 fields in a 2023 data-jobs dataset.</p>
+                                <div class="project-outcomes">
+                                    <h4>Dashboard Features</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Added selections for job title, country, and schedule type.</li>
+                                        <li><span class="outcome-num">2</span> Used multi-criteria median-salary formulas and data validation.</li>
+                                        <li><span class="outcome-num">3</span> Compared salaries by role and location with chart and map views.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Microsoft Excel</span>
+                                    <span class="tech-pill">Formulas</span>
+                                    <span class="tech-pill">Data Validation</span>
+                                    <span class="tech-pill">Pivot Charts</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-excel-dashboard">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/data-jobs-salary-dashboard.xlsx" download>Download workbook</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Excel project: salary and skills analysis -->
+                    <div class="project-card reveal" data-category="data-analytics excel" id="proj-data-jobs-excel-analysis">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-excel-analysis" aria-label="Open Excel skills and salary analysis chart"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/excel-skills-chart.png" alt="Excel skills and salary analysis chart" loading="lazy"></a>
+                                <span class="project-duration">Course Project</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Data Jobs Salary and Skills Analysis</h3>
+                                    <span class="project-type-tag">Excel Analytics</span>
+                                </div>
+                                <p class="project-desc">Prepared job and skill tables for analysis, then connected them through job ID in the Excel Data Model.</p>
+                                <div class="project-outcomes">
+                                    <h4>Analysis and Methods</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Shaped and prepared source tables in Power Query.</li>
+                                        <li><span class="outcome-num">2</span> Created DAX median-salary measures and explored pay by job title and region.</li>
+                                        <li><span class="outcome-num">3</span> Used PivotTables and PivotCharts to compare skill demand and salary patterns by skill count.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Power Query</span>
+                                    <span class="tech-pill">Power Pivot</span>
+                                    <span class="tech-pill">DAX</span>
+                                    <span class="tech-pill">PivotTables</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-excel-analysis">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/data-jobs-skills-analysis.xlsx" download>Download workbook</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SQL project: ecommerce business analysis -->
+                    <div class="project-card reveal" data-category="data-analytics sql" id="proj-ecommerce-sql">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-ecommerce-sql" aria-label="Open SQL monthly revenue query result chart"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/sql-revenue.png" alt="SQL monthly revenue query result chart" loading="lazy"></a>
+                                <span class="project-duration">25 Questions</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">E-Commerce Business Analysis</h3>
+                                    <span class="project-type-tag">Microsoft SQL Server</span>
+                                </div>
+                                <p class="project-desc">Answered 25 business questions using customer, product, order, and order-item data to explore customer activity, product performance, and sales trends.</p>
+                                <div class="project-outcomes">
+                                    <h4>Queries and Questions</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Joined related tables and used aggregations, CASE expressions, and CTEs.</li>
+                                        <li><span class="outcome-num">2</span> Analyzed order value, repeat and inactive customers, and top products.</li>
+                                        <li><span class="outcome-num">3</span> Used window functions for monthly revenue, running totals, and month-over-month comparisons.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">SQL Server</span>
+                                    <span class="tech-pill">Joins</span>
+                                    <span class="tech-pill">CTEs</span>
+                                    <span class="tech-pill">Window Functions</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-ecommerce-sql">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/sql-ecommerce-queries.zip" download>Download SQL files</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Power BI project: data jobs dashboard -->
+                    <div class="project-card reveal" data-category="data-analytics powerbi" id="proj-data-jobs-powerbi">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-powerbi" aria-label="Open Power BI Data Jobs dashboard page 1 preview"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/powerbi-jobs-page1.gif" alt="Power BI Data Jobs dashboard page 1 preview" loading="lazy"></a>
+                                <span class="project-duration">Power BI</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Data Jobs Dashboard (v1 and v2.0)</h3>
+                                    <span class="project-type-tag">Power BI</span>
+                                </div>
+                                <p class="project-desc">Created two report versions on data-job postings. Version 1 has a two-page market overview with job-title drill-through, while version 2.0 refines the analysis into a single-page dashboard.</p>
+                                <div class="project-outcomes">
+                                    <h4>Report Features</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Version 1 presents job counts, median pay, and job-title detail; version 2.0 compares skills per job, skill popularity, and salary by role.</li>
+                                        <li><span class="outcome-num">2</span> Added a job-title drill-through page, filters, bookmarks, and location views.</li>
+                                        <li><span class="outcome-num">3</span> Prepared data with Power Query and built measures and relationships for report exploration.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Power BI</span>
+                                    <span class="tech-pill">Power Query</span>
+                                    <span class="tech-pill">DAX</span>
+                                    <span class="tech-pill">Data Modeling</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-data-jobs-powerbi">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/data-jobs-dashboard-v1.pbix" download>Download PBIX v1</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Excel project: ecommerce sales dashboard -->
+                    <div class="project-card reveal" data-category="data-analytics excel" id="proj-ecommerce-excel">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Data Analytics/analytics-projects.html#proj-ecommerce-excel" aria-label="Open E-Commerce sales dashboard screenshot"><img class="project-preview-thumb" src="Projects/Data Analytics/previews/excel-ecommerce-dashboard.png" alt="E-Commerce sales dashboard screenshot" loading="lazy"></a>
+                                <span class="project-duration">Excel Analysis</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">E-Commerce Sales Dashboard</h3>
+                                    <span class="project-type-tag">Excel</span>
+                                </div>
+                                <p class="project-desc">Cleaned and analyzed 3,025 sales records, then built dashboard views to explore payment methods, product categories, regions, orders, and sales channels.</p>
+                                <div class="project-outcomes">
+                                    <h4>Business Insights</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> UPI had the highest revenue at approximately INR 1.29 crore.</li>
+                                        <li><span class="outcome-num">2</span> Electronics had the highest category profit at approximately INR 15.04 lakh.</li>
+                                        <li><span class="outcome-num">3</span> Compared revenue and profit across sales channels and regions.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Microsoft Excel</span>
+                                    <span class="tech-pill">Data Cleaning</span>
+                                    <span class="tech-pill">PivotTables</span>
+                                    <span class="tech-pill">KPI Reporting</span>
+                                </div>
+                            
+                                <div class="project-actions"><a class="btn btn-project btn-secondary" href="Projects/Data Analytics/analytics-projects.html#proj-ecommerce-excel">View samples</a><a class="btn btn-project btn-primary" href="Projects/Data Analytics/files/ecommerce-sales-dashboard.xlsx" download>Download workbook</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 1: AI Code Reviewer -->
+                    <div class="project-card reveal" data-category="python" id="proj-code-reviewer">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/project-previews/ai-code-reviewer.svg" target="_blank" rel="noopener" aria-label="Open AI Code Reviewer project preview"><img class="project-preview-thumb" src="Projects/project-previews/ai-code-reviewer.svg" alt="AI Code Reviewer interface preview" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header"><h3 class="project-title">AI Code Reviewer</h3><span class="project-type-tag">Python &amp; AI</span></div>
+                                <p class="project-desc">A Streamlit application that uses the Google Gemini API to review submitted code, surface potential bugs and security concerns, and suggest corrected or refactored code.</p>
+                                <div class="project-outcomes"><h4>Key Features</h4><ul>
+                                    <li><span class="outcome-num">1</span> Accepts code for interactive review in a Streamlit interface.</li>
+                                    <li><span class="outcome-num">2</span> Returns AI-generated observations on possible bugs and security issues.</li>
+                                    <li><span class="outcome-num">3</span> Provides suggested fixes and code-improvement guidance.</li>
+                                </ul></div>
+                                <div class="project-tech"><span class="tech-pill">Python</span><span class="tech-pill">Streamlit</span><span class="tech-pill">Google Gemini API</span></div>
+                                <div class="project-actions"><a href="Projects/AI Code Reviewer/AI_Code_Reviewer_Source.zip" download="AI_Code_Reviewer_Source.zip" class="btn btn-project btn-primary">Download source</a><a href="https://github.com/Khushal-Kumar" target="_blank" rel="noopener" class="btn btn-project btn-secondary">GitHub Profile <i class="fa-brands fa-github"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Classic Snake Game Web -->
+                    <div class="project-card reveal" data-category="web" id="proj-snake-web">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/Snake Game/img/bg.jpg" target="_blank" rel="noopener" aria-label="Open full-size Original Snake Game artwork"><img class="project-preview-thumb" src="Projects/Snake Game/img/bg.jpg" alt="Original Snake Game artwork" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Classic Snake Game - Web Version</h3>
+                                    <span class="project-type-tag">Web Development</span>
+                                </div>
+                                <p class="project-desc">A clean, browser-based recreation of the traditional Snake Game using the HTML5 Canvas API for high-performance rendering and collision math.</p>
+                                <div class="project-outcomes">
+                                    <h4>Key Outcomes</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Canvas-based rendering updates the game board during play.</li>
+                                        <li><span class="outcome-num">2</span> Built-in local storage system tracking scores and high-scores across restarts.</li>
+                                        <li><span class="outcome-num">3</span> Checks wall boundaries and self-collisions during movement.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">HTML5 Canvas</span>
+                                    <span class="tech-pill">CSS3</span>
+                                    <span class="tech-pill">JavaScript</span>
+                                    <span class="tech-pill">DOM API</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="Projects/Snake Game/index.html" target="_blank" class="btn btn-project btn-primary" id="demo-snake-web">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="https://github.com/Khushal-Kumar/Snake-Game" target="_blank" class="btn btn-project btn-secondary" id="repo-snake-web">View Repo <i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: 3x3 Sliding Puzzle Game -->
+                    <div class="project-card reveal" data-category="web" id="proj-puzzle-game">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/3x3 Puzzle Game/logo.png" target="_blank" rel="noopener" aria-label="Open full-size Original 3x3 puzzle game logo"><img class="project-preview-thumb" src="Projects/3x3 Puzzle Game/logo.png" alt="Original 3x3 puzzle game logo" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">3x3 Sliding Puzzle Game</h3>
+                                    <span class="project-type-tag">Web Development</span>
+                                </div>
+                                <p class="project-desc">Interactive sliding puzzle game utilizing matrix inversion counts to generate strictly solvable scrambles, with performance tracking and sliding animations.</p>
+                                <div class="project-outcomes">
+                                    <h4>Key Outcomes</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Uses inversion-count logic to generate solvable board arrangements.</li>
+                                        <li><span class="outcome-num">2</span> Adds tile movement transitions and tracks player moves.</li>
+                                        <li><span class="outcome-num">3</span> Complete move counters and victory conditions evaluated instantly.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">HTML5</span>
+                                    <span class="tech-pill">CSS3</span>
+                                    <span class="tech-pill">JavaScript</span>
+                                    <span class="tech-pill">Matrix Math</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="Projects/3x3 Puzzle Game/index.html" target="_blank" class="btn btn-project btn-primary" id="demo-puzzle">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="https://github.com/Khushal-Kumar/Puzzle-Game" target="_blank" class="btn btn-project btn-secondary" id="repo-puzzle">View Repo <i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Python Snake Game Desktop -->
+                    <div class="project-card reveal" data-category="python" id="proj-snake-desktop">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/project-previews/python-snake.svg" target="_blank" rel="noopener" aria-label="Open full-size Python Tkinter Snake project cover illustration"><img class="project-preview-thumb" src="Projects/project-previews/python-snake.svg" alt="Python Tkinter Snake project cover illustration" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Snake Game (Python Desktop)</h3>
+                                    <span class="project-type-tag">Python & OOP</span>
+                                </div>
+                                <p class="project-desc">A desktop GUI Snake Game built using Tkinter, featuring event-driven animations, apple spawning algorithms, and persistent high scores.</p>
+                                <div class="project-outcomes">
+                                    <h4>Key Outcomes</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Structured clean code applying strict Object-Oriented Design patterns.</li>
+                                        <li><span class="outcome-num">2</span> Managed responsive GUI cycles using Tkinter's event-loop scheduling.</li>
+                                        <li><span class="outcome-num">3</span> Local file storage integration for high-score tracking and loading.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Tkinter GUI</span>
+                                    <span class="tech-pill">OOP Design</span>
+                                    <span class="tech-pill">File I/O</span>
+                                </div>
+                                <div class="project-links">
+                                    <span class="btn btn-project btn-disabled" title="Desktop Python App">Desktop App</span>
+                                    <a href="https://github.com/khush4lkum4r/Snake-Game" target="_blank" class="btn btn-project btn-secondary" id="repo-snake-python">View Repo <i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Basic Calculator Web App -->
+                    <div class="project-card reveal" data-category="web" id="proj-calculator">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/project-previews/calculator.svg" target="_blank" rel="noopener" aria-label="Open full-size Calculator project cover illustration"><img class="project-preview-thumb" src="Projects/project-previews/calculator.svg" alt="Calculator project cover illustration" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Basic Calculator Web App</h3>
+                                    <span class="project-type-tag">Web Development</span>
+                                </div>
+                                <p class="project-desc">A responsive browser-based calculator with mathematical expression handling and keyboard controls in a clean interface.</p>
+                                <div class="project-outcomes">
+                                    <h4>Key Outcomes</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> Evaluates arithmetic expressions and supports keyboard input.</li>
+                                        <li><span class="outcome-num">2</span> Provides a responsive layout for browser and mobile-sized screens.</li>
+                                        <li><span class="outcome-num">3</span> Complete physical keyboard bindings support for efficient input.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">HTML5</span>
+                                    <span class="tech-pill">CSS3 (Glassmorphism)</span>
+                                    <span class="tech-pill">JavaScript</span>
+                                    <span class="tech-pill">Event Listeners</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="Projects/Calculator/index.html" target="_blank" class="btn btn-project btn-primary" id="demo-calculator">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="https://github.com/Khushal-Kumar/Calculator" target="_blank" class="btn btn-project btn-secondary" id="repo-calculator">View Repo <i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Connect Four -->
+                    <div class="project-card reveal" data-category="python" id="proj-connectfour">
+                        <div class="project-card-inner">
+                            <div class="project-left-panel">
+                                <a class="project-thumbnail-link" href="Projects/project-previews/connect-four.svg" target="_blank" rel="noopener" aria-label="Open full-size Connect Four project cover illustration"><img class="project-preview-thumb" src="Projects/project-previews/connect-four.svg" alt="Connect Four project cover illustration" loading="lazy"></a>
+                                <span class="project-duration">2025</span>
+                            </div>
+                            <div class="project-right-panel">
+                                <div class="project-header">
+                                    <h3 class="project-title">Connect Four - Player vs CPU</h3>
+                                    <span class="project-type-tag">Python CLI</span>
+                                </div>
+                                <p class="project-desc">A command-line terminal version of Connect Four with random CPU decision logic, board coordinate validations, and multidirectional search win checks.</p>
+                                <div class="project-outcomes">
+                                    <h4>Key Outcomes</h4>
+                                    <ul>
+                                        <li><span class="outcome-num">1</span> 2D grid matrix algorithms detecting wins in vertical, horizontal, and diagonals.</li>
+                                        <li><span class="outcome-num">2</span> Validated CPU move validation preventing illegal placements in filled columns.</li>
+                                        <li><span class="outcome-num">3</span> Clean terminal rendering showing updated board columns synchronously.</li>
+                                    </ul>
+                                </div>
+                                <div class="project-tech">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Random Module</span>
+                                    <span class="tech-pill">2D Grid Logic</span>
+                                    <span class="tech-pill">CLI Formatting</span>
+                                </div>
+                                <div class="project-links">
+                                    <span class="btn btn-project btn-disabled" title="Terminal Command-Line Game">CLI Game</span>
+                                    <a href="https://github.com/khush4lkum4r/Connect-Four" target="_blank" class="btn btn-project btn-secondary" id="repo-connectfour">View Repo <i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: SKILLS -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid" id="skills-grid">
+                    <div class="skills-card reveal" id="skill-cat-languages">
+                        <div class="skills-card-header"><div class="skills-icon"><i class="fa-solid fa-code"></i></div><h3>Programming Languages</h3></div>
+                        <div class="skills-list skill-tags"><span class="skill-tag">Python (OOP and logic)</span><span class="skill-tag">Java (Basics)</span><span class="skill-tag">JavaScript (project work)</span><span class="skill-tag">C / C++ (coursework)</span></div>
+                    </div>
+                    <div class="skills-card reveal" id="skill-cat-data">
+                        <div class="skills-card-header"><div class="skills-icon"><i class="fa-solid fa-chart-pie"></i></div><h3>Data &amp; Analytics</h3></div>
+                        <div class="skills-list skill-tags"><span class="skill-tag">Excel (PivotTables and dashboards)</span><span class="skill-tag">SQL / MySQL (query practice)</span><span class="skill-tag">Power BI (basic DAX)</span><span class="skill-tag">Tableau (basics)</span><span class="skill-tag">Pandas and NumPy</span><span class="skill-tag">Exploratory data analysis</span><span class="skill-tag">Data visualisation with Matplotlib</span></div>
+                    </div>
+                    <div class="skills-card reveal" id="skill-cat-web">
+                        <div class="skills-card-header"><div class="skills-icon"><i class="fa-solid fa-globe"></i></div><h3>Web Development</h3></div>
+                        <div class="skills-list skill-tags"><span class="skill-tag">HTML5 and CSS3</span><span class="skill-tag">Responsive layouts</span><span class="skill-tag">JavaScript DOM</span><span class="skill-tag">HTML5 Canvas API</span></div>
+                    </div>
+                    <div class="skills-card reveal" id="skill-cat-tools">
+                        <div class="skills-card-header"><div class="skills-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Tools &amp; Core CS</h3></div>
+                        <div class="skills-list skill-tags"><span class="skill-tag">VS Code</span><span class="skill-tag">Git and GitHub</span><span class="skill-tag">DBMS fundamentals</span><span class="skill-tag">Data structures and algorithms (coursework)</span></div>
+                    </div>
+                </div>
+                <p class="skills-note">Hands-on exposure from coursework and personal projects. I am currently refreshing core topics; Java is at a basic level.</p>
+            </div>
+        </section>
+
+        <!-- PAGE 7: CERTIFICATIONS -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certifications-grid" id="certifications-grid">
+                    <!-- Google Certificate -->
+                    <div class="cert-card reveal" id="cert-google">
+                        <div class="cert-image-container">
+                            <a class="certificate-open" href="certificates/GoogleGemini.pdf" target="_blank" rel="noopener" aria-label="Open full certificate PDF"><img src="certificates/GoogleGemini.jpg" alt="Google Gemini Student Ambassador Certificate" class="cert-img"></a>
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-header">
+                                <span class="cert-provider-badge">Google</span>
+                                <span class="cert-year">2025</span>
+                            </div>
+                            <h3 class="cert-title">Google Gemini Student Ambassador Certificate</h3>
+                            <p class="cert-desc">Covered generative AI concepts, Google Gemini models, prompt engineering structures, ethical AI considerations, and developer integrations.</p>
+                        </div>
+                    </div>
+
+                    <!-- FCC Certificate -->
+                    <div class="cert-card reveal" id="cert-fcc">
+                        <div class="cert-image-container">
+                            <a class="certificate-open" href="certificates/FreeCodeCamp.pdf" target="_blank" rel="noopener" aria-label="Open full certificate PDF"><img src="certificates/FreeCodeCamp.jpg" alt="Web Development Certification" class="cert-img"></a>
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-header">
+                                <span class="cert-provider-badge">freeCodeCamp</span>
+                                <span class="cert-year">2025</span>
+                            </div>
+                            <h3 class="cert-title">Web Development Certification</h3>
+                            <p class="cert-desc">Extensive hands-on curriculum representing HTML5, CSS3, JavaScript scripting, responsive web layout layouts, and browser UI applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Udemy Certificate -->
+                    <div class="cert-card reveal" id="cert-udemy">
+                        <div class="cert-image-container">
+                            <a class="certificate-open" href="certificates/Udemy.pdf" target="_blank" rel="noopener" aria-label="Open full certificate PDF"><img src="certificates/Udemy.jpg" alt="Python Programming Certificate" class="cert-img"></a>
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-header">
+                                <span class="cert-provider-badge">Udemy</span>
+                                <span class="cert-year">2025</span>
+                            </div>
+                            <h3 class="cert-title">Python Programming - Code With Harry</h3>
+                            <p class="cert-desc">Intensive program covering core Python syntax, OOP design principles, Tkinter GUI library desktop interfaces, and algorithmic problem-solving tasks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 8: ACHIEVEMENTS -->
+        <section id="achievements" class="section achievements-section">
+            <div class="container">
+                <h2 class="section-title">Achievements & Recognition</h2>
+                <p class="section-subtitle">A summary of key milestones, leadership roles, and technical achievements throughout my academic and professional career.</p>
+                
+                <!-- Stat Counters -->
+                <div class="stat-counters" id="stat-counters">
+                    <div class="stat-box" id="stat-experience">
+                        <div class="stat-num-wrapper">
+                            <span class="stat-num" data-val="1">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-box" id="stat-certifications">
+                        <div class="stat-num-wrapper">
+                            <span class="stat-num" data-val="3">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-box" id="stat-projects">
+                        <div class="stat-num-wrapper">
+                            <span class="stat-num" data-val="12">0</span>
+                        </div>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-box" id="stat-awards">
+                        <div class="stat-num-wrapper">
+                            <span class="stat-num" data-val="4">0</span>
+                        </div>
+                        <span class="stat-label">Key Milestones</span>
+                    </div>
+                </div>
+
+                <!-- Achievements Grid -->
+                <div class="achievements-grid" id="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card reveal" id="ach-gemini">
+                        <div class="ach-badge-pill">
+                            <i class="fa-solid fa-trophy"></i>
+                            <span>Leadership</span>
+                        </div>
+                        <div class="ach-image-container">
+                            <a class="certificate-open" href="certificates/GoogleGemini.pdf" target="_blank" rel="noopener" aria-label="Open full Google Gemini certificate"><img src="certificates/GoogleGemini.jpg" alt="Google Student Ambassador" class="ach-img"></a>
+                        </div>
+                        <div class="ach-content">
+                            <div class="ach-meta">
+                                <span class="ach-year">2025</span>
+                                <span class="ach-org">Google</span>
+                            </div>
+                            <h3 class="ach-title">Google Gemini Student Ambassador</h3>
+                            <p class="ach-desc">Selected from the university cohort to represent Google's AI capabilities, designing and executing prompt-engineering workshops for 100+ students.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card reveal" id="ach-internpe">
+                        <div class="ach-badge-pill">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span>Professional</span>
+                        </div>
+                        <div class="ach-image-container">
+                            <a class="certificate-open" href="certificates/Internship Completion Certificate (Python Programming).png" target="_blank" rel="noopener" aria-label="Open full Python internship certificate"><img src="certificates/Internship Completion Certificate (Python Programming).png" alt="Python Internship Complete" class="ach-img"></a>
+                        </div>
+                        <div class="ach-content">
+                            <div class="ach-meta">
+                                <span class="ach-year">2025</span>
+                                <span class="ach-org">InternPe</span>
+                            </div>
+                            <h3 class="ach-title">Python Developer Internship</h3>
+                            <p class="ach-desc">Completed four Python assignment projects during a six-week internship, practicing GUI programming and application logic.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card reveal" id="ach-projects">
+                        <div class="ach-badge-pill">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <span>Technical</span>
+                        </div>
+                        <div class="ach-image-container">
+                            <img src="achievements/independent_projects.png" alt="8 Projects Built" class="ach-img">
+                        </div>
+                        <div class="ach-content">
+                            <div class="ach-meta">
+                                <span class="ach-year">2025</span>
+                                <span class="ach-org">Self-Directed</span>
+                            </div>
+                            <h3 class="ach-title">8 Independent Projects Completed</h3>
+                            <p class="ach-desc">Successfully engineered 4 Python desktop GUI programs (Tkinter/OOP) and 4 Web apps (HTML/CSS/JS Canvas) demonstrating parallel technical capability.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card reveal" id="ach-certs">
+                        <div class="ach-badge-pill">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Academic</span>
+                        </div>
+                        <div class="ach-image-container">
+                            <img src="achievements/certifications_completion.png" alt="3 Certifications Completed" class="ach-img">
+                        </div>
+                        <div class="ach-content">
+                            <div class="ach-meta">
+                                <span class="ach-year">2025</span>
+                                <span class="ach-org">Google / freeCodeCamp / Udemy</span>
+                            </div>
+                            <h3 class="ach-title">3 Professional Certifications Completed</h3>
+                            <p class="ach-desc">Acquired formal certifications in Web Development, Python OOP, and Generative AI prompt architectures alongside full-time Computer Science studies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 9: CONTACT -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch - Let's Create Something Amazing</h2>
+                <div class="contact-grid">
+                    <!-- Left: Form -->
+                    <div class="contact-form-card reveal" id="contact-form-card">
+                        <form id="portfolio-contact-form" class="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <input type="text" id="form-name" name="name" class="form-input" required placeholder=" ">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <div class="form-line" id="line-name"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" name="email" class="form-input" required placeholder=" ">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <div class="form-line" id="line-email"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="form-subject" name="subject" class="form-input" required placeholder=" ">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <div class="form-line" id="line-subject"></div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="form-message" name="message" class="form-input textarea-input" required placeholder=" "></textarea>
+                                <label for="form-message" class="form-label">Message</label>
+                                <div class="form-line" id="line-message"></div>
+                            </div>
+                            <button type="submit" class="btn btn-submit" id="btn-submit-form">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div id="form-feedback-message" class="form-feedback"></div>
+                    </div>
+
+                    <!-- Right: Info Panel -->
+                    <div class="contact-info-panel reveal" id="contact-info-panel">
+                        <div class="info-header">
+                            <h3>Let's Connect</h3>
+                            <p>Have a question or want to work together? Feel free to reach out using the details below or send a message directly.</p>
+                        </div>
+                        <div class="info-rows">
+                            <div class="info-row" id="info-row-email">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">Email</span>
+                                    <a href="mailto:khushalkumar4567@gmail.com" class="info-value">khushalkumar4567@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-row" id="info-row-phone">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">Phone</span>
+                                    <a href="tel:+917409138501" class="info-value">+91 740913 8501</a>
+                                </div>
+                            </div>
+                            <div class="info-row" id="info-row-location">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">Location</span>
+                                    <span class="info-value">Uttar Pradesh, India</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-social-links">
+                            <h4>Find Me On</h4>
+                            <div class="social-pills">
+                                <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                                <a href="https://github.com/khush4lkum4r" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">KK</span>
+                <h3>Khushal Kumar</h3>
+                <p class="footer-tagline">Data Analytics · Python · Front-End Development</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/khush4lkum4r" target="_blank" rel="noopener" class="footer-social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="footer-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:khushalkumar4567@gmail.com" class="footer-social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Khushal Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

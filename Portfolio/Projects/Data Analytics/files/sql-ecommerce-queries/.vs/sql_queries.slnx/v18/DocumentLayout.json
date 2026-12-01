@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\05_final_insights.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:05_final_insights.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\04_advanced_analysis.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:04_advanced_analysis.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\03_business_analysis.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:03_business_analysis.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\02_basic_insights.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:02_basic_insights.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\01_data_understanding.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:01_data_understanding.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "01_data_understanding.sql - sagar.master (SAGAR\\sagar (58))",
+              "DocumentMoniker": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\01_data_understanding.sql",
+              "RelativeDocumentMoniker": "01_data_understanding.sql",
+              "ToolTip": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\01_data_understanding.sql - sagar.master (SAGAR\\sagar (58))",
+              "RelativeToolTip": "01_data_understanding.sql - sagar.master (SAGAR\\sagar (58))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-03T08:05:42.159Z",
+              "EditorCaption": " - sagar.master (SAGAR\\sagar (58))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "02_basic_insights.sql - sagar.master (SAGAR\\sagar (53))",
+              "DocumentMoniker": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\02_basic_insights.sql",
+              "RelativeDocumentMoniker": "02_basic_insights.sql",
+              "ToolTip": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\02_basic_insights.sql - sagar.master (SAGAR\\sagar (53))",
+              "RelativeToolTip": "02_basic_insights.sql - sagar.master (SAGAR\\sagar (53))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-03T08:05:28.184Z",
+              "EditorCaption": " - sagar.master (SAGAR\\sagar (53))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "03_business_analysis.sql - sagar.master (SAGAR\\sagar (54))",
+              "DocumentMoniker": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\03_business_analysis.sql",
+              "RelativeDocumentMoniker": "03_business_analysis.sql",
+              "ToolTip": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\03_business_analysis.sql - sagar.master (SAGAR\\sagar (54))",
+              "RelativeToolTip": "03_business_analysis.sql - sagar.master (SAGAR\\sagar (54))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-03T08:05:28.372Z",
+              "EditorCaption": " - sagar.master (SAGAR\\sagar (54))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "04_advanced_analysis.sql - sagar.master (SAGAR\\sagar (55))",
+              "DocumentMoniker": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\04_advanced_analysis.sql",
+              "RelativeDocumentMoniker": "04_advanced_analysis.sql",
+              "ToolTip": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\04_advanced_analysis.sql - sagar.master (SAGAR\\sagar (55))",
+              "RelativeToolTip": "04_advanced_analysis.sql - sagar.master (SAGAR\\sagar (55))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-03T08:05:28.614Z",
+              "EditorCaption": " - sagar.master (SAGAR\\sagar (55))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "05_final_insights.sql - sagar.master (SAGAR\\sagar (56))",
+              "DocumentMoniker": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\05_final_insights.sql",
+              "RelativeDocumentMoniker": "05_final_insights.sql",
+              "ToolTip": "D:\\WorkSpace\\GitHub\\sql-e-commerce-analysis-project\\sql_queries\\05_final_insights.sql - sagar.master (SAGAR\\sagar (56))",
+              "RelativeToolTip": "05_final_insights.sql - sagar.master (SAGAR\\sagar (56))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-03T08:05:28.772Z",
+              "EditorCaption": " - sagar.master (SAGAR\\sagar (56))"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
