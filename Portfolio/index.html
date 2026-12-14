@@ -59,21 +59,12 @@
                     </p>
                     <div class="landing-cta" id="landing-cta">
                         <a href="#about" class="btn btn-primary" id="btn-learn-more">Learn More About Me <i class="fa-solid fa-arrow-down"></i></a>
-                        <div class="dropdown" id="landing-cv-resume-dropdown">
-                            <button type="button" class="btn btn-secondary dropdown-toggle" id="btn-download-menu" aria-haspopup="true" aria-expanded="false">
-                                Download CV / Resume <i class="fa-solid fa-chevron-down"></i>
-                            </button>
-                            <div class="dropdown-menu" aria-labelledby="btn-download-menu">
-                                <a href="downloads/Khushal_Kumar_Resume.pdf" download="Khushal_Kumar_Resume.pdf" data-download-file="Khushal_Kumar_Resume.pdf" class="dropdown-item"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
-                                <a href="downloads/Khushal_Kumar_CV.pdf" download="Khushal_Kumar_CV.pdf" data-download-file="Khushal_Kumar_CV.pdf" class="dropdown-item"><i class="fa-solid fa-file-invoice"></i> Download CV</a>
-                            </div>
-                        </div>
+                        
                         <a href="#contact" class="btn btn-secondary" id="btn-get-in-touch">Get In Touch <i class="fa-solid fa-paper-plane"></i></a>
                     </div>
                     <div class="landing-socials" id="landing-socials">
                         <a href="https://github.com/Khushal-Kumar" target="_blank" rel="noopener" class="social-icon" id="social-github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                         <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="social-icon" id="social-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="mailto:khushalkumar4567@gmail.com" class="social-icon" id="social-email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
                     </div>
                 </div>
             </div>
@@ -106,15 +97,7 @@
                         </p>
                         
                         <div class="about-cta">
-                            <div class="dropdown" id="about-cv-resume-dropdown">
-                                <button type="button" class="btn btn-primary dropdown-toggle" id="btn-download-menu-about" aria-haspopup="true" aria-expanded="false">
-                                    Download CV / Resume <i class="fa-solid fa-chevron-down"></i>
-                                </button>
-                                <div class="dropdown-menu" aria-labelledby="btn-download-menu-about">
-                                    <a href="downloads/Khushal_Kumar_Resume.pdf" download="Khushal_Kumar_Resume.pdf" data-download-file="Khushal_Kumar_Resume.pdf" class="dropdown-item"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
-                                    <a href="downloads/Khushal_Kumar_CV.pdf" download="Khushal_Kumar_CV.pdf" data-download-file="Khushal_Kumar_CV.pdf" class="dropdown-item"><i class="fa-solid fa-file-invoice"></i> Download CV</a>
-                                </div>
-                            </div>
+                            
                         </div>
                         
                         <section class="about-at-a-glance" aria-labelledby="about-glance-title">
@@ -881,56 +864,20 @@
                 <div class="contact-grid">
                     <!-- Left: Form -->
                     <div class="contact-form-card reveal" id="contact-form-card">
-                        <form id="portfolio-contact-form" class="contact-form" action="#" method="POST">
-                            <div class="form-group">
-                                <input type="text" id="form-name" name="name" class="form-input" required placeholder=" ">
-                                <label for="form-name" class="form-label">Full Name</label>
-                                <div class="form-line" id="line-name"></div>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="form-email" name="email" class="form-input" required placeholder=" ">
-                                <label for="form-email" class="form-label">Email Address</label>
-                                <div class="form-line" id="line-email"></div>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" id="form-subject" name="subject" class="form-input" required placeholder=" ">
-                                <label for="form-subject" class="form-label">Subject</label>
-                                <div class="form-line" id="line-subject"></div>
-                            </div>
-                            <div class="form-group">
-                                <textarea id="form-message" name="message" class="form-input textarea-input" required placeholder=" "></textarea>
-                                <label for="form-message" class="form-label">Message</label>
-                                <div class="form-line" id="line-message"></div>
-                            </div>
-                            <button type="submit" class="btn btn-submit" id="btn-submit-form">
-                                <span>Send Message</span>
-                                <i class="fa-solid fa-paper-plane"></i>
-                            </button>
-                        </form>
-                        <div id="form-feedback-message" class="form-feedback"></div>
+                        <div class="contact-form">
+                            <h3>Professional inquiries</h3>
+                            <p>Connect with me on LinkedIn to get in touch.</p>
+                            <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="btn btn-secondary">Connect via LinkedIn <i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
                     </div>
 
                     <!-- Right: Info Panel -->
                     <div class="contact-info-panel reveal" id="contact-info-panel">
                         <div class="info-header">
                             <h3>Let's Connect</h3>
-                            <p>Have a question or want to work together? Feel free to reach out using the details below or send a message directly.</p>
+                            <p>Connect through the social links below.</p>
                         </div>
                         <div class="info-rows">
-                            <div class="info-row" id="info-row-email">
-                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                                <div class="info-details">
-                                    <span class="info-label">Email</span>
-                                    <a href="mailto:khushalkumar4567@gmail.com" class="info-value">khushalkumar4567@gmail.com</a>
-                                </div>
-                            </div>
-                            <div class="info-row" id="info-row-phone">
-                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                                <div class="info-details">
-                                    <span class="info-label">Phone</span>
-                                    <a href="tel:+917409138501" class="info-value">+91 740913 8501</a>
-                                </div>
-                            </div>
                             <div class="info-row" id="info-row-location">
                                 <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
                                 <div class="info-details">
@@ -963,7 +910,6 @@
             <div class="footer-socials">
                 <a href="https://github.com/khush4lkum4r" target="_blank" rel="noopener" class="footer-social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 <a href="https://linkedin.com/in/khush4lkum4r" target="_blank" rel="noopener" class="footer-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="mailto:khushalkumar4567@gmail.com" class="footer-social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
             </div>
             <div class="footer-copy">
                 <p>&copy; 2026 Khushal Kumar. All rights reserved.</p>
